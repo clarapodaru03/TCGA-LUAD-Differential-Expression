@@ -1,8 +1,3 @@
----
-editor_options: 
-  markdown: 
-    wrap: 72
----
 
 # Transcriptomic Profiling and Translational Bioinformatics in Lung Adenocarcinoma (TCGA-LUAD)
 
