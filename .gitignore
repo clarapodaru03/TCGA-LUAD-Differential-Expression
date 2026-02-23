@@ -1,0 +1,12 @@
+# Ignore heavy data files
+*.rds
+GDCdata/
+*.RData
+
+# Ignore HTML reports and temporary output
+*.html
+
+# Ignore RStudio and temporary R files
+.Rhistory
+.Rproj.user/
+.RData
